@@ -1,0 +1,1 @@
+![mining](https://media.discordapp.net/attachments/1051524895252697249/1371142476143792228/tools.png?ex=68220f70&is=6820bdf0&hm=bd390db8b0575cce20e2e2dea38021e044156ea43b62b30e7375e63957f642d6&=&format=webp&quality=lossless&width=1042&height=89)
