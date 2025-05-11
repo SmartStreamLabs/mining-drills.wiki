@@ -3,7 +3,7 @@
 
 # The Mining Helmed has many benefits during mines. The helmet gives you effects: 
 
-1 - Glowing | Visibility for your friends
-2 - Night Vision | Look in the dark
-3 - Haste Level 3 | Faster efficiency
-4 - Fire Resistance Level 2 | Protection against fire & lava
+## 1 - Glowing | Visibility for your friends
+## 2 - Night Vision | Look in the dark
+## 3 - Haste Level 3 | Faster efficiency
+## 4 - Fire Resistance Level 2 | Protection against fire & lava
