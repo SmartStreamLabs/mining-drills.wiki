@@ -1,1 +1,1 @@
-Welcome to the mining-drills wiki!
+Welcome to the Mining Drills & Tools wiki page!
