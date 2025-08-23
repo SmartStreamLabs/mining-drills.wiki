@@ -1,4 +1,4 @@
-# 1.21.6 NeoForge | Waiting for release⚠️
+# 1.21.8 NeoForge | In development ⚠️
 # 1.21.5 NeoForge | Supported ✅
 # 1.21.4 NeoForge | Supported ✅
 # 1.21.1 NeoForge | Supported ✅
